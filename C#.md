@@ -1,0 +1,1 @@
+By using ref and out keywords we can pass the parameters by reference.
